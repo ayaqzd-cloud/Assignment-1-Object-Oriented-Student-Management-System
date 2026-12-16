@@ -53,3 +53,29 @@ Demonstrates system functionality by creating `Student` objects, updating their 
 1. Open a terminal and navigate to the `src` directory inside the repository:
    ```bash
    cd src
+   javac *.java
+   java Main
+
+D. Screenshots
+=== Student List ===
+Student{id='ST-2601', name='Amina Kassymova', major='Software Engineering', gpa=3.85, credits=32, honors=true}
+Student{id='ST-2602', name='Daniyar Nurlanov', major='Computer Science', gpa=3.40, credits=28, honors=false}
+Student{id='ST-2603', name='Alina Tulegenova', major='Cybersecurity', gpa=3.92, credits=36, honors=true}
+Student{id='ST-2604', name='Dias Serikov', major='Data Science', gpa=3.15, credits=24, honors=false}
+Student{id='ST-2605', name='Madina Bekova', major='Information Systems', gpa=3.60, credits=30, honors=true}
+Error: Index 10 is out of bounds for course capacity 5.
+
+=== Course Summary ===
+Course{courseName='Object-Oriented Programming', instructor='Dr. Kairat Akhmetov', enrolled=5/5, averageGPA=3.58}
+Course Average GPA: 3.58
+Highest Credit Student in Course: Student{id='ST-2603', name='Alina Tulegenova', major='Cybersecurity', gpa=3.92, credits=36, honors=true}
+
+=== Array Data Processing ===
+Top GPA Student: Student{id='ST-2603', name='Alina Tulegenova', major='Cybersecurity', gpa=3.92, credits=36, honors=true}
+Number of Honors Students (GPA >= 3.5): 3
+Total Credits Earned Across All Students: 150
+
+E. Reflection
+Building this Student Management System reinforced how object-oriented design separates data representation from business logic. Structuring Student and Course as independent classes made the driver code in Main clean, modular, and easy to extend. One of the main challenges was handling edge cases safely—specifically preventing NullPointerException when iterating over partially filled Student[] arrays and validating array indices and GPA boundaries.
+
+Encapsulation proved especially valuable because keeping fields private and routing updates through validated methods prevented invalid states (such as negative credits or out-of-range GPAs) from corrupting calculations. Overall, applying composition and strict access control demonstrated how OOP principles improve reliability and maintainability in Java applications.
