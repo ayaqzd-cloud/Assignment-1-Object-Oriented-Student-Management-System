@@ -57,7 +57,8 @@ Demonstrates system functionality by creating `Student` objects, updating their 
    java Main
 
 D. Screenshots
-<img width="792" height="568" alt="output png" src="https://github.com/user-attachments/assets/58ffd275-a090-495a-ac3c-c94e102df74b" />
+<img width="814" height="382" alt="image" src="https://github.com/user-attachments/assets/d319c20e-d373-45a1-b099-f674c254feb0" />
+
 
 E. Reflection
 Building this Student Management System reinforced how object-oriented design separates data representation from business logic. Structuring Student and Course as independent classes made the driver code in Main clean, modular, and easy to extend. One of the main challenges was handling edge cases safely—specifically preventing NullPointerException when iterating over partially filled Student[] arrays and validating array indices and GPA boundaries.
